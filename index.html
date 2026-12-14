@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard Quiz App</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header>
+    <h1>Flashcard Quiz App</h1>
+    <p>Learn, Practice and Improve Your Knowledge</p>
+</header>
+
+<main class="container">
+
+    <section id="flashcardSection">
+
+        <p id="cardCount">Card 1 of 30</p>
+
+        <div class="flashcard">
+            <h2 id="question"></h2>
+            <p id="answer" class="hidden"></p>
+        </div>
+
+        <button onclick="toggleAnswer()">Show Answer</button>
+        <button onclick="previousCard()">Previous</button>
+        <button onclick="nextCard()">Next</button>
+
+        <hr>
+
+        <h2>Add New Flashcard</h2>
+
+        <input type="text" id="newQuestion"
+               placeholder="Enter Question">
+
+        <textarea id="newAnswer"
+                  placeholder="Enter Answer"></textarea>
+
+        <button onclick="addCard()">Add Flashcard</button>
+
+        <hr>
+
+        <h2>Manage Flashcards</h2>
+
+        <button onclick="editCard()">Edit Current Card</button>
+        <button class="delete-btn"
+                onclick="deleteCard()">Delete Current Card</button>
+
+        <hr>
+
+        <h2>Ready for a Test?</h2>
+        <p>Test your knowledge with multiple-choice questions.</p>
+
+        <button onclick="startQuiz()">Start Quiz Mode</button>
+
+    </section>
+
+
+    <section id="quizSection" class="hidden">
+
+        <h2>Quiz Mode</h2>
+
+        <p id="quizProgress">Question 1 of 10</p>
+
+        <h3 id="quizQuestion"></h3>
+
+        <div id="optionsContainer"></div>
+
+        <p id="quizFeedback"></p>
+
+        <button id="nextQuizButton"
+                onclick="nextQuizQuestion()"
+                disabled>Next Question</button>
+
+        <div id="quizResult" class="hidden"></div>
+
+        <button onclick="backToFlashcards()">Back to Flashcards</button>
+
+    </section>
+
+</main>
+
+<footer>
+    Flashcard Quiz App | Learning Made Easy
+</footer>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
